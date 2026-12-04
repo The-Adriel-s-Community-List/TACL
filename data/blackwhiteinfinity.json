@@ -13,7 +13,14 @@
             "link": "https://www.youtube.com/watch?v=v2bvAyW8ms4",
             "percent": 100,
             "hz": 120
-        } ],
+        },
+    {
+            "user": "Gustavxqzz",
+            "link": "https://youtu.be/PhAY12vQzcc?si=sx-kb17jUh_BQ0LZ",
+            "percent": 97,
+            "hz": 60
+        }
+    ],
     "rating": "deco",
     "tags": ["wave", "ship", "spam", "fast paced", "timings"],
     "comentario": "tags para dificuldade: wave, ship, ufo, robot, cube, flow, fast paced, timings, spam, 2-players, nerve control e chokepoints.",
