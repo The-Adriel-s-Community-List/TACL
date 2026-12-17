@@ -13,11 +13,17 @@
             "percent": 100,
             "hz": 120
 },
-{
+    {
             "user": "Mamamia898",
             "link": "https://www.youtube.com/watch?v=ONkT_rcyPgk",
             "percent": 100,
             "hz": 60
+        },
+    {
+            "user": "Kosmo",
+            "link": "https://youtu.be/MvtawdrSkQk?is=Shh2T-fijMFp0dee",
+            "percent": 100,
+            "hz": 120
         } ],
 
     "rating": "epic",
